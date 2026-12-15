@@ -36,15 +36,24 @@
 // Class: A blueprint or template used to create objects.
 // Object: An instance of a class.
 
-//---------- this and new -------------
+//---------- this, new, constructor and prototype -------------
 
 // this: In JavaScript, this refers to the object that is currently executing the function. It helps us access the properties and methods of the current object.
 
 // new: In JavaScript, the new keyword is used to create a new object from a constructor function or class. It creates an object and initializes its properties using the constructor function.
+
+//constructor: A constructor is a function used to create and initialize objects.
+
+//prototype: Prototype is an object which allows us to share properties and methods between multiple objects instead of creating separate copies for every object.
 
 //Note:
 
 // this -> Refers to the current object.
 // new -> Creates a new object.
 // constructor -> Initializes the object's properties.
-// prototype -> Allows objects to share methods.
+// prototype -> Allows objects to share properties and methods.
+
+// Encapsulation – Wrapping data and methods together.
+// Abstraction – Hiding implementation details.
+// Inheritance – Reusing parent properties and methods.
+// Polymorphism – Same method, different behaviors.
