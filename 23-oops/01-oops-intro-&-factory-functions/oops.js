@@ -35,3 +35,16 @@
 
 // Class: A blueprint or template used to create objects.
 // Object: An instance of a class.
+
+//---------- this and new -------------
+
+// this: In JavaScript, this refers to the object that is currently executing the function. It helps us access the properties and methods of the current object.
+
+// new: In JavaScript, the new keyword is used to create a new object from a constructor function or class. It creates an object and initializes its properties using the constructor function.
+
+//Note:
+
+// this -> Refers to the current object.
+// new -> Creates a new object.
+// constructor -> Initializes the object's properties.
+// prototype -> Allows objects to share methods.
