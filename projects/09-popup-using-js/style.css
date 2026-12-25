@@ -7,3 +7,119 @@
 body {
   background-color: #decdac;
 }
+
+.open-popup-wrapper {
+  width: 450px;
+  height: 240px;
+  background-color: #fefaf3;
+  margin: 0 auto;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  border-radius: 12px;
+  box-shadow: 0px 5px 10px 2px rgba(0, 0, 0, 0.23);
+}
+
+.open-btn {
+  padding: 15px 25px;
+  background-color: #ebbf53;
+  color: #fefaf3;
+  font-size: 18px;
+  font-weight: 400;
+  outline: none;
+  border: none;
+  border-radius: 30px;
+  cursor: pointer;
+  box-shadow: 0px 5px 10px 2px rgba(0, 0, 0, 0.23);
+}
+
+.popup-card {
+  width: 600px;
+  height: 300px;
+  background-color: #fefaf3;
+  position: fixed;
+  inset: 0;
+  margin: auto;
+  border-radius: 12px;
+  box-shadow: 0px 5px 10px 2px rgba(0, 0, 0, 0.23);
+  display: none;
+}
+
+.close-btn {
+  font-size: 40px;
+  font-weight: 700;
+  position: absolute;
+  top: 0px;
+  right: 10px;
+  cursor: pointer;
+}
+
+.popup-card-contents {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 50px;
+}
+
+.popup-image {
+  width: 180px;
+  position: relative;
+  top: -30px;
+  left: 40px;
+}
+
+.text-container {
+  margin-inline: 40px;
+}
+
+.popup-heading {
+  font-size: 40px;
+  font-weight: 400;
+}
+
+.popup-paragraph {
+  font-size: 18px;
+  font-weight: 400;
+}
+
+form {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  margin-top: 15px;
+}
+
+.input-box {
+  width: 350px;
+  height: 50px;
+  color: #afa187;
+  font-size: 18px;
+  font-weight: 400;
+  padding-left: 20px;
+  background-color: #eee8dd;
+  outline: none;
+  border: 1.5px solid #afa187;
+  border-right: none;
+  border-top-left-radius: 20px;
+  border-bottom-left-radius: 20px;
+}
+
+.input-box::placeholder {
+  color: #afa187;
+  font-size: 18px;
+  font-weight: 400;
+}
+
+.submit-btn {
+  background-color: #ebbf53;
+  color: #fefaf3;
+  font-size: 18px;
+  font-weight: 400;
+  padding: 15px 20px;
+  outline: none;
+  border: none;
+  border-right: none;
+  border-top-right-radius: 20px;
+  border-bottom-right-radius: 20px;
+  cursor: pointer;
+}

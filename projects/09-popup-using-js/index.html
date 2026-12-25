@@ -5,7 +5,29 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <title>Popup Using JavaScript</title>
     <link rel="stylesheet" href="./style.css" />
-    <script src="./popup-using.js"></script>
+    <script src="./popup-using.js" defer></script>
   </head>
-  <body></body>
+  <body>
+    <div class="open-popup-wrapper">
+      <button class="open-btn">Get Newsletter</button>
+    </div>
+    <div class="popup-card">
+      <div class="close-btn">&times;</div>
+      <div class="popup-card-contents">
+        <img src="./popup-image.svg" alt="Popup Image" class="popup-image" />
+
+        <div class="text-container">
+          <h3 class="popup-heading">Don't miss out.</h3>
+          <p class="popup-paragraph">
+            Sign up for your newsletter to stay in the loop.
+          </p>
+        </div>
+      </div>
+
+      <form action="">
+        <input type="text" placeholder="Enter Email" class="input-box" />
+        <button type="submit" class="submit-btn">Subscribe</button>
+      </form>
+    </div>
+  </body>
 </html>
