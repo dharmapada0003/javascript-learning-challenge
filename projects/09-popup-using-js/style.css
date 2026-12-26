@@ -45,6 +45,14 @@ body {
   display: none;
 }
 
+.popup-card.open {
+  display: block;
+}
+
+.close {
+  display: none;
+}
+
 .close-btn {
   font-size: 40px;
   font-weight: 700;
