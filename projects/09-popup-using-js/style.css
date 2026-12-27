@@ -9,10 +9,12 @@ body {
 }
 
 .open-popup-wrapper {
-  width: 450px;
-  height: 240px;
+  width: 400px;
+  height: 200px;
   background-color: #fefaf3;
-  margin: 0 auto;
+  position: fixed;
+  inset: 0;
+  margin: auto;
   display: flex;
   justify-content: center;
   align-items: center;
@@ -33,24 +35,30 @@ body {
   box-shadow: 0px 5px 10px 2px rgba(0, 0, 0, 0.23);
 }
 
+.popup-card-wrapper {
+  position: fixed;
+  inset: 0;
+}
+
+.popup-card-wrapper.popup-open {
+  background-color: rgba(0, 0, 0, 0.2);
+}
+
 .popup-card {
   width: 600px;
   height: 300px;
   background-color: #fefaf3;
-  position: fixed;
-  inset: 0;
-  margin: auto;
+  position: absolute;
+  left: 50%;
+  top: 50%;
   border-radius: 12px;
   box-shadow: 0px 5px 10px 2px rgba(0, 0, 0, 0.23);
-  display: none;
+  transform: scale(0);
+  transition: transform 0.2s ease-in-out;
 }
 
 .popup-card.open {
-  display: block;
-}
-
-.close {
-  display: none;
+  transform: scale(1);
 }
 
 .close-btn {
