@@ -38,19 +38,21 @@ body {
 .popup-card-wrapper {
   position: fixed;
   inset: 0;
+  pointer-events: none;
 }
 
 .popup-card-wrapper.popup-open {
-  background-color: rgba(0, 0, 0, 0.2);
+  background-color: rgba(0, 0, 0, 0.5);
+  pointer-events: all;
 }
 
 .popup-card {
   width: 600px;
   height: 300px;
   background-color: #fefaf3;
-  position: absolute;
-  left: 50%;
-  top: 50%;
+  position: fixed;
+  inset: 0;
+  margin: auto;
   border-radius: 12px;
   box-shadow: 0px 5px 10px 2px rgba(0, 0, 0, 0.23);
   transform: scale(0);
